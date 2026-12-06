@@ -1,0 +1,50 @@
+{
+  "accuracy": 0.8571428571428571,
+  "sample_count": 28,
+  "classes": [
+    "Travaux",
+    "Services",
+    "Études",
+    "Fournitures"
+  ],
+  "report": {
+    "Fournitures": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "Services": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1.0
+    },
+    "Travaux": {
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "f1-score": 0.8,
+      "support": 2.0
+    },
+    "Études": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1-score": 0.6666666666666666,
+      "support": 2.0
+    },
+    "accuracy": 0.8571428571428571,
+    "macro avg": {
+      "precision": 0.9166666666666666,
+      "recall": 0.875,
+      "f1-score": 0.8666666666666666,
+      "support": 7.0
+    },
+    "weighted avg": {
+      "precision": 0.9047619047619048,
+      "recall": 0.8571428571428571,
+      "f1-score": 0.8476190476190475,
+      "support": 7.0
+    }
+  },
+  "trained_at": "2026-08-21T08:35:11.663876"
+}

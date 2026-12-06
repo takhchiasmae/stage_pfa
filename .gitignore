@@ -1,0 +1,90 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Environnement Virtuel
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Frontend (Node)
+node_modules/
+dist/
+.npm
+
+# Données (Ne pas commiter les gros fichiers)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/text/*
+!data/processed/text/.gitkeep
+data/processed/json/*
+!data/processed/json/.gitkeep
+data/samples/*
+!data/samples/.gitkeep
+data/ocr_cache/*
+!data/ocr_cache/.gitkeep
+
+
+# Modèles ML
+ml/models/*.pkl
+ml/models/*.joblib
+!ml/models/.gitkeep
+
+# IDE & OS
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Backups & archives (T0.2)
+_archive/
+*.bak
+*.bak.*
+
+# SQLite runtime files
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Tests / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.cache
+
+# Alembic
+alembic/__pycache__/
+
+# Base de donnees SQLite locale
+ged.db
+".aider*" 
+.aider.chat.history.md 
+
+tessdata/
+extracted_doc*.txt
+test_ara_fra.txt
+test_ocr_run.txt
